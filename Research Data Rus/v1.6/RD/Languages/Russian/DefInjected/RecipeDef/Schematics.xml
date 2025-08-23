@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\RecipeDefs\Schematics.xml-->
+
+    <!-- Make Biology Schematics -->
+    <BiologySchematicsRecipe.label>Составить биосхему</BiologySchematicsRecipe.label>
+    <!-- Biology schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <BiologySchematicsRecipe.description>Первый из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</BiologySchematicsRecipe.description>
+    <!-- Makeing Biology Schematics. -->
+    <BiologySchematicsRecipe.jobString>Составляет биосхему.</BiologySchematicsRecipe.jobString>
+
+    <!-- Make Clinical Schematics -->
+    <ClinicalSchematicsRecipe.label>Составить медицинскую схему</ClinicalSchematicsRecipe.label>
+    <!-- Clinical schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <ClinicalSchematicsRecipe.description>Второй из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</ClinicalSchematicsRecipe.description>
+    <!-- Makeing Clinical Schematics. -->
+    <ClinicalSchematicsRecipe.jobString>Составляет медицинскую схему.</ClinicalSchematicsRecipe.jobString>
+
+    <!-- Make Engineering Schematics -->
+    <EngineeringSchematicsRecipe.label>Составить инженерную схему</EngineeringSchematicsRecipe.label>
+    <!-- Engineering schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <EngineeringSchematicsRecipe.description>Третий из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</EngineeringSchematicsRecipe.description>
+    <!-- Makeing Engineering Schematics. -->
+    <EngineeringSchematicsRecipe.jobString>Составляет инженерную схему.</EngineeringSchematicsRecipe.jobString>
+</LanguageData>

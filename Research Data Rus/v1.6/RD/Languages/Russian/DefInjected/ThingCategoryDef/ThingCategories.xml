@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\ThingCategoryDefs\ThingCategories.xml-->
+
+    <!-- Research -->
+    <Research.label>Исследование</Research.label>
+
+    <!-- Samples -->
+    <Samples.label>Образцы</Samples.label>
+
+    <!-- Schematics -->
+    <Schematics.label>Схемы</Schematics.label>
+</LanguageData>

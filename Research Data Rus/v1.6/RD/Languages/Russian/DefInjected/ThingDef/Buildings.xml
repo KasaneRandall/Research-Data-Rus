@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <!--\Defs\ThingDefs_Buildings\Buildings.xml-->
+
+  <!-- Research Sample Bench -->
+  <ResearchSampleBench.label>стол для исследования образцов</ResearchSampleBench.label>
+  <!-- The research samples bench is used to collect research samples to write research papers and assemble research data that is needed to do any research. Links to research benches: +10% research bonus. -->
+  <ResearchSampleBench.description>Верстак, необходимый для создания исследовательских образцов и схем, используемых для ускорения проведения любых исследований. Даёт +10% к скорости исследований, если размещён рядом с исследовательским столом.</ResearchSampleBench.description>
+
+  <!-- Archotech Analyzer -->
+  <ArchotechAnalyzer.label>архоанализатор</ArchotechAnalyzer.label>
+  <!-- The Archotech Analyzer is a very high-tech reconstruction of the Analyzer modul, combind with archotech data. It uses Archotech Data when build and to function, constantly use data at all time, giving a huge +50% resourch bonus when active. -->
+  <ArchotechAnalyzer.description>Архоанализатор - это высокотехнологичная версия мультианализатора, совместимая с данными архортека. Постоянно потребляет данные архотека. Когда активен дает +50% к скорости исследований.</ArchotechAnalyzer.description>
+  <!-- Archotech Data -->
+  <ArchotechAnalyzer.comps.3.fuelGizmoLabel>данные архотека</ArchotechAnalyzer.comps.3.fuelGizmoLabel>
+  <!-- Archotech Data  -->
+  <ArchotechAnalyzer.comps.3.fuelLabel>данные архотека</ArchotechAnalyzer.comps.3.fuelLabel>
+</LanguageData>

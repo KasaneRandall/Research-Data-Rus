@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\WorkGiverDef\SampleBench_WorkGivers.xml-->
+
+    <!-- craft -->
+    <DoResearchSampleBench.label>собирать</DoResearchSampleBench.label>
+    <!-- Craft -->
+    <DoResearchSampleBench.verb>Собирать</DoResearchSampleBench.verb>
+    <!-- Crafting at -->
+    <DoResearchSampleBench.gerund>Собирать на</DoResearchSampleBench.gerund>
+</LanguageData>

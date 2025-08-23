@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--RimWorld ref-->
+
+    <!-- Research Papers -->
+    <SimpleResearchBench.comps.CompRefuelable.fuelGizmoLabel>Исследовательская работа</SimpleResearchBench.comps.CompRefuelable.fuelGizmoLabel>
+
+    <!-- Research Papers -->
+    <SimpleResearchBench.comps.CompRefuelable.fuelLabel>Исследовательская работа</SimpleResearchBench.comps.CompRefuelable.fuelLabel>
+
+    <!-- Research Data -->
+    <HiTechResearchBench.comps.CompRefuelable.fuelGizmoLabel>Исследовательские данные</HiTechResearchBench.comps.CompRefuelable.fuelGizmoLabel>
+
+    <!-- Research Data -->
+    <HiTechResearchBench.comps.CompRefuelable.fuelLabel>Исследовательские данные</HiTechResearchBench.comps.CompRefuelable.fuelLabel>
+
+    <!-- Analyzer Data -->
+    <MultiAnalyzer.comps.CompRefuelable.fuelGizmoLabel>Аналитические данные</MultiAnalyzer.comps.CompRefuelable.fuelGizmoLabel>
+
+    <!-- Analyzer Data -->
+    <MultiAnalyzer.comps.CompRefuelable.fuelLabel>Аналитические данные</MultiAnalyzer.comps.CompRefuelable.fuelLabel>
+</LanguageData>

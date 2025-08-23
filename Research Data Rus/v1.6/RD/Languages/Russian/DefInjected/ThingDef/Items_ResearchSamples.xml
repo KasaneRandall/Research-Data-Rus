@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\ThigsDefs_Items\Items_ResearchData.xml-->
+
+    <!-- Organic Research Sample -->
+    <OrganicResearchSamples.label>Органические образцы</OrganicResearchSamples.label>
+    <!-- Organic research samples are collected from organic nutrition, to use and examined when writing research papers or assembling research data. -->
+    <OrganicResearchSamples.description>Органические образцы создаются из различного органического материала.Используется при написании исследовательской работы или сборке исследовательских данных.</OrganicResearchSamples.description>
+
+    <!-- Metallic Research Samples -->
+    <MetallicResearchSamples.label>Металлические образцы</MetallicResearchSamples.label>
+    <!-- Metallic research samples are collected from metallic resources, to use and examined when writing research papers or assembling research data. -->
+    <MetallicResearchSamples.description>Металлические образцы создаются из различного металического хлама. Используется при написании исследовательской работы или сборке исследовательских данных.</MetallicResearchSamples.description>
+
+    <!-- Fabric Research Samples -->
+    <FabricResearchSamples.label>Образцы ткани</FabricResearchSamples.label>
+    <!-- Fabric research samples are collected from cloth and leather fabrics, to use and examined when writing research papers or assembling research data. -->
+    <FabricResearchSamples.description>Образцы ткани получаются из текстиля. Используется при написании исследовательской работы или сборке исследовательских данных.</FabricResearchSamples.description>
+
+    <!-- Component Research Samples -->
+    <ComponentResearchSamples.label>Образцы компонентов</ComponentResearchSamples.label>
+    <!-- Component research samples are collected from Industrial components, to use and examined when assembling research data. -->
+    <ComponentResearchSamples.description>Образцы компонентов отбирается из компонентов. Используется при написании схем и создании аналитических данных.</ComponentResearchSamples.description>
+</LanguageData>

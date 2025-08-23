@@ -1,0 +1,16 @@
+<LanguageData>
+	<!-- Patches\Gloomy FIX_TemperaryPatche.xml -->
+
+	<!-- simple research bench -->
+	<RGK_SimpleResearchBench.label>простой стол для исследований</RGK_SimpleResearchBench.label>
+	<!-- A simple bench with writing implements and simple measurement devices. Researchers work here to discover new things. -->
+	<RGK_SimpleResearchBench.description>Простой стол для исследований с простыми инструментами. Исследователи работают здесь, чтобы открывать что-то новое.</RGK_SimpleResearchBench.description>
+
+
+	<!-- Patches\Mod_Buildings.xml -->	
+
+	<!-- Research Papers -->
+	<RR_ThinkingSpot.comps.1.fuelLabel>Исследовательская работа</RR_ThinkingSpot.comps.1.fuelLabel>
+	<!-- Research Papers -->
+	<RR_ThinkingSpot.comps.1.fuelGizmoLabel>Исследовательская работа</RR_ThinkingSpot.comps.1.fuelGizmoLabel>
+</LanguageData>

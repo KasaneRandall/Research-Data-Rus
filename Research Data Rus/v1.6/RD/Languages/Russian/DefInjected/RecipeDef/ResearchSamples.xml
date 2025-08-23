@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\RecipeDefs\ResearchSamples.xml-->
+
+    <!-- Collect Organic Research Samples -->
+    <OrganicResearchSamplesRecipe.label>Собрать органические образцы</OrganicResearchSamplesRecipe.label>
+    <!-- Organic research samples are collected from organic nutrition, to use and examined when writing research papers or assembling research data. -->
+    <OrganicResearchSamplesRecipe.description>Органические образцы создаются из различного органического материала.Используется при написании исследовательской работы или сборке исследовательских данных.</OrganicResearchSamplesRecipe.description>
+    <!-- Collecting Organic Research Samples. -->
+    <OrganicResearchSamplesRecipe.jobString>Собирает органические образцы.</OrganicResearchSamplesRecipe.jobString>
+
+    <!-- Collect Metallic Research Samples -->
+    <MetallicResearchSamplesRecipe.label>Собрать металлические образцы</MetallicResearchSamplesRecipe.label>
+    <!-- Metallic research samples are collected from metallic resources, to use and examined when writing research papers or assembling research data. -->
+    <MetallicResearchSamplesRecipe.description>Металлические образцы создаются из различного металического хлама. Используется при написании исследовательской работы или сборке исследовательских данных.</MetallicResearchSamplesRecipe.description>
+    <!-- Collecting Metallic Research Samples. -->
+    <MetallicResearchSamplesRecipe.jobString>Собирает металические образцы.</MetallicResearchSamplesRecipe.jobString>
+
+    <!-- Collect Fabric Research Samples -->
+    <FabricResearchSamplesRecipe.label>Собрать образцы ткани</FabricResearchSamplesRecipe.label>
+    <!-- Fabric research samples are collected from cloth and leather fabrics, to use and examined when writing research papers or assembling research data. -->
+    <FabricResearchSamplesRecipe.description>Образцы ткани получаются из текстиля. Используется при написании исследовательской работы или сборке исследовательских данных.</FabricResearchSamplesRecipe.description>
+    <!-- Collecting Fabric Research Samples. -->
+    <FabricResearchSamplesRecipe.jobString>Собирает образцы ткани.</FabricResearchSamplesRecipe.jobString>
+
+    <!-- Collect Component Research Samples -->
+    <ComponentResearchSamplesRecipe.label>Собрать образцы компонентов</ComponentResearchSamplesRecipe.label>
+    <!-- Component research samples are collected from Industrial components, to use and examined when assembling research data. -->
+    <ComponentResearchSamplesRecipe.description>Образцы компонентов отбирается из компонентов. Используется при написании схем и создании аналитических данных.</ComponentResearchSamplesRecipe.description>
+    <!-- Collecting Component Research Samples. -->
+    <ComponentResearchSamplesRecipe.jobString>Собирает образцы компонентов.</ComponentResearchSamplesRecipe.jobString>
+
+    <!-- Expert - Collect Organic Research Samples x2 -->
+    <OrganicResearchSamplesExpertRecipe.label>Собрать органические образцы x2</OrganicResearchSamplesExpertRecipe.label>
+    <!-- Organic Research Samples are collected from organic nutrition, to use and examined when writing research papers or assembling research data. -->
+    <OrganicResearchSamplesExpertRecipe.description>Органические образцы создаются из различного органического материала.Используется при написании исследовательской работы или сборке исследовательских данных.</OrganicResearchSamplesExpertRecipe.description>
+    <!-- Collecting Organic Research Samples. -->
+    <OrganicResearchSamplesExpertRecipe.jobString>Собирает органические образцы.</OrganicResearchSamplesExpertRecipe.jobString>
+
+    <!-- Expert - Collect Metallic Research Samples x2 -->
+    <MetallicResearchSamplesExpertRecipe.label>Собрать металлические образцы x2</MetallicResearchSamplesExpertRecipe.label>
+    <!-- Metallic research samples are collected from metallic resources, to use and examined when writing research papers or assembling research data. -->
+    <MetallicResearchSamplesExpertRecipe.description>Металлические образцы создаются из различного металического хлама. Используется при написании исследовательской работы или сборке исследовательских данных.</MetallicResearchSamplesExpertRecipe.description>
+    <!-- Collecting Metallic Research Samples. -->
+    <MetallicResearchSamplesExpertRecipe.jobString>Собирает металические образцы.</MetallicResearchSamplesExpertRecipe.jobString>
+
+    <!-- Expert - Collect Fabric Research Samples x2 -->
+    <FabricResearchSamplesExpertRecipe.label>Собрать образцы ткани x2</FabricResearchSamplesExpertRecipe.label>
+    <!-- Fabric research samples are collected from cloth and leather fabrics, to use and examined when writing research papers or assembling research data. -->
+    <FabricResearchSamplesExpertRecipe.description>Образцы ткани получаются из текстиля. Используется при написании исследовательской работы или сборке исследовательских данных.</FabricResearchSamplesExpertRecipe.description>
+    <!-- Collecting Fabric Research Samples. -->
+    <FabricResearchSamplesExpertRecipe.jobString>Собирает образцы ткани.</FabricResearchSamplesExpertRecipe.jobString>
+
+    <!-- Expert - Collect Component Research Samples x2 -->
+    <ComponentResearchSamplesExpertRecipe.label>Собрать образцы компонентов x2</ComponentResearchSamplesExpertRecipe.label>
+    <!-- Component research samples are collected from Industrial components, to use and examined when assembling research data. -->
+    <ComponentResearchSamplesExpertRecipe.description>Образцы компонентов отбирается из компонентов. Используется при написании схем и создании аналитических данных.</ComponentResearchSamplesExpertRecipe.description>
+    <!-- Collecting Component Research Samples. -->
+    <ComponentResearchSamplesExpertRecipe.jobString>Собирает образцы компонентов.</ComponentResearchSamplesExpertRecipe.jobString>
+</LanguageData>

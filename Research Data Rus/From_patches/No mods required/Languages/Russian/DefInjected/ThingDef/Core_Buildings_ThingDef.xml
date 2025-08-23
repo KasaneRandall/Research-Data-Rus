@@ -1,0 +1,17 @@
+<LanguageData>
+	<!-- _Translation\Grabbed_Defs_from_patches\Core_Buildings0.xml -->
+	<!-- Research Papers -->
+	<SimpleResearchBench.comps.1.fuelLabel>Исследовательская работа</SimpleResearchBench.comps.1.fuelLabel>
+	<!-- Research Papers -->
+	<SimpleResearchBench.comps.1.fuelGizmoLabel>Исследовательская работа</SimpleResearchBench.comps.1.fuelGizmoLabel>
+	
+	<!-- Research Data -->
+	<HiTechResearchBench.comps.1.fuelLabel>Исследовательские данные</HiTechResearchBench.comps.1.fuelLabel>
+	<!-- Research Data -->
+	<HiTechResearchBench.comps.1.fuelGizmoLabel>Исследовательские данные</HiTechResearchBench.comps.1.fuelGizmoLabel>
+	
+	<!-- Analyzer Data -->
+	<MultiAnalyzer.comps.1.fuelLabel>Аналитические данные</MultiAnalyzer.comps.1.fuelLabel>
+	<!-- Analyzer Data -->
+	<MultiAnalyzer.comps.1.fuelGizmoLabel>Аналитические данные</MultiAnalyzer.comps.1.fuelGizmoLabel>
+</LanguageData>

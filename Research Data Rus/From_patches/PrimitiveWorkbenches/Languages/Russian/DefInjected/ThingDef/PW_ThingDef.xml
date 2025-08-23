@@ -1,0 +1,13 @@
+<LanguageData>
+	<!-- Patches\Mod_Buildings.xml -->
+	
+	<!-- Research Papers -->
+	<VBY_PrimitiveResearchTable.comps.1.fuelLabel>Исследовательская работа</VBY_PrimitiveResearchTable.comps.1.fuelLabel>
+	<!-- Research Papers -->
+	<VBY_PrimitiveResearchTable.comps.1.fuelGizmoLabel>Исследовательская работа</VBY_PrimitiveResearchTable.comps.1.fuelGizmoLabel>
+	
+	<!-- Research Papers -->
+	<VBY_PrimitiveResearchSpot.comps.1.fuelLabel>Исследовательская работа</VBY_PrimitiveResearchSpot.comps.1.fuelLabel>
+	<!-- Research Papers -->
+	<VBY_PrimitiveResearchSpot.comps.1.fuelGizmoLabel>Исследовательская работа</VBY_PrimitiveResearchSpot.comps.1.fuelGizmoLabel>
+</LanguageData>

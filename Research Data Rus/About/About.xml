@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Research Data Rus</name>
+	<author>Kasane Randall</author>  
+	<packageId>KasaneRandall.rus.ResearchData</packageId>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<modVersion IgnoreIfNoMatchingField="True">1.0</modVersion>
+	<url>https://github.com/KasaneRandall/Research-Data-Rus</url>
+	<modDependencies>
+      <li>
+        <packageId>kongkim.ResearchData</packageId>
+        <displayName>Research Data</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/3001121619</steamWorkshopUrl>
+      </li>
+    </modDependencies>
+	<loadAfter>
+		<li>kongkim.ResearchData</li>
+		<li>kongkim.ResearchDataTheory</li>
+	</loadAfter>
+	<description>
+<![CDATA[<color=#ED2939>Это перевод мода Research Data</color>
+<color=#D21F3C>Опционально: перевод дополнения Research Data Theory</color>
+
+Описание <color=#66C0F4>Research Data</color>:
+
+Research Data - это облегченный исследовательский мод, в котором в основном используется собственная механика Rimworlds. Цель мода - сделать исследования немного интереснее, чем просто стоять на месте за исследовательским столом. Собирайте исследовательские образцы, создавайте исследовательские статьи и данные и добавляйте их в раздел "Исследования", чтобы начать исследование.
+
+Описание <color=#66C0F4>Research Data Theory</color>:
+
+Research Data Theory - это небольшое дополнение к Research Data mod, которое делает ваши исследования более интерактивными, поскольку вам нужно каждый день выполнять теоретические исследования (ритуал), чтобы создавать теоретические статьи и данные.
+]]>
+	</description>
+</ModMetaData>

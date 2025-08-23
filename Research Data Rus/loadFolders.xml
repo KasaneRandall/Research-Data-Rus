@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.5>
+    <li>v1.6/RD/</li>
+    <li>From_patches/No mods required</li>
+    <li IfModActive="Happycam.MultiAnalyzers">From_patches/MoreMultiAnalyzers</li>
+    <li IfModActive="Solaris.FurnitureBase">From_patches/GloomyFurniture</li>
+    <li IfModActive="PrimitiveProduction.velcroboy333">From_patches/PrimitiveWorkbenches</li>
+    <li IfModActive="4loris4.MoreLinkables">From_patches/MoreLinkables</li>
+    <li IfModActive="zal.researchspot">From_patches/ResearchSpot</li>
+    <li IfModActive="PeteTimesSix.ResearchReinvented.SteppingStones">From_patches/ResearchReinvented_SteppingStones</li>
+    <li IfModActive="kongkim.ResearchDataTheory">v1.6/RDT</li>
+  </v1.5>
+  <v1.6>
+    <li>v1.6/RD/</li>
+    <li>From_patches/No mods required</li>
+    <li IfModActive="Happycam.MultiAnalyzers">From_patches/MoreMultiAnalyzers</li>
+    <li IfModActive="Solaris.FurnitureBase">From_patches/GloomyFurniture</li>
+    <li IfModActive="PrimitiveProduction.velcroboy333">From_patches/PrimitiveWorkbenches</li>
+    <li IfModActive="4loris4.MoreLinkables">From_patches/MoreLinkables</li>
+    <li IfModActive="zal.researchspot">From_patches/ResearchSpot</li>
+    <li IfModActive="PeteTimesSix.ResearchReinvented.SteppingStones">From_patches/ResearchReinvented_SteppingStones</li>
+    <li IfModActive="kongkim.ResearchDataTheory">v1.6/RDT</li>
+  </v1.6>
+</loadFolders>

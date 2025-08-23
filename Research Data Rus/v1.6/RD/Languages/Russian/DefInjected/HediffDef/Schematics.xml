@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\Drugs\Schematics.xml-->
+
+    <!-- Biology Schematics -->
+    <BiologySchematicsBonus.label>Биосхема</BiologySchematicsBonus.label>
+    <!-- a biology schematic -->
+    <BiologySchematicsBonus.labelNoun>биосхема</BiologySchematicsBonus.labelNoun>
+    <!-- Biology schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <BiologySchematicsBonus.description>Первый из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</BiologySchematicsBonus.description>
+
+    <!-- Clinical Schematics -->
+    <ClinicalSchematicsBonus.label>Медицинская схема</ClinicalSchematicsBonus.label>
+    <!-- a clinical schematic -->
+    <ClinicalSchematicsBonus.labelNoun>медицинская схема</ClinicalSchematicsBonus.labelNoun>
+    <!-- Clinical schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <ClinicalSchematicsBonus.description>Второй из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</ClinicalSchematicsBonus.description>
+
+    <!-- Eng. Schematics -->
+    <EngineeringSchematicsBonus.label>Инженерная схема</EngineeringSchematicsBonus.label>
+    <!-- a engineering schematic -->
+    <EngineeringSchematicsBonus.labelNoun>инженерная схема</EngineeringSchematicsBonus.labelNoun>
+    <!-- Engineering schematics are helpful when doing research, as they give a better research understanding for a time when read. They come in 3 types and stack with each other.\n\nSchematics works with the drug policy system but without any negative sides besides the cost, as they are expansive but can give a huge bonus to your research if stacked together. -->
+    <EngineeringSchematicsBonus.description>Третий из типов схем. Схемы полезны при исследованиях, так как при чтении они позволяют лучше понять результаты исследования. Они бывают 3-х типов и сочетаются друг с другом.\n\nСхемы работают через систему приёма лекарств и наркотиков, но без каких-либо негативных сторон, кроме стоимости. Но она оправдана большим бонусом к скорости исследования, который дают схемы, если их сложить вместе.</EngineeringSchematicsBonus.description>
+</LanguageData>

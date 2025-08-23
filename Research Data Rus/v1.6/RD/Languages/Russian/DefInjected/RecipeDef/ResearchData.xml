@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--\Defs\RecipeDefs\Recipes_ResearchData.xml-->
+
+    <!-- Write Research Papers -->
+    <ResearchPapersRecipe.label>Создать исследовательскую работу</ResearchPapersRecipe.label>
+    <!-- Research Papers are used for simple research and is written by examining one of the 3 basic research samples.\n\nResearch papers last 24 hours when doing simple research. -->
+    <ResearchPapersRecipe.description>Исследовательская работа используются для проведения простых исследований и создаётся на основе одного из трёх базовых образцов для исследований.\n\nИсследовательской работы хватает на 24 часа простого исследования.</ResearchPapersRecipe.description>
+    <!-- Writing Research Papers. -->
+    <ResearchPapersRecipe.jobString>Пишет исследовательскую работу.</ResearchPapersRecipe.jobString>
+
+    <!-- Assemble Research Data -->
+    <ResearchDataRecipe.label>Собрать исследовательские данные</ResearchDataRecipe.label>
+    <!-- Research Data are used for high-tech research and is Assemble with steel, silver and all 3 basic research samples.\n\nResearch data last 24 hours when doing high-tech research. -->
+    <ResearchDataRecipe.description>Исследовательские данные используются для проведения простых исследований и создаются  с использованием одного из трёх базовых образцов для исследований с добавлением стали и серебра.\n\nИсследовательских данных хватает на 24 часа высокотехнологичного исследования.</ResearchDataRecipe.description>
+    <!-- Assembling Research Data. -->
+    <ResearchDataRecipe.jobString>Собирает исследовательские данные.</ResearchDataRecipe.jobString>
+
+    <!-- Assemble Analyzer Data -->
+    <AnalyzerDataRecipe.label>Собрать аналитические данные</AnalyzerDataRecipe.label>
+    <!-- Analyzer Data are required for the multi-analyzer to function. Its expansive, and use gold and all 4 types og research samples.\n\nAnalyzer Data last 3 days when being researched at the multi-analyzer. -->
+    <AnalyzerDataRecipe.description>Аналитические данные необходимы для работы мультианализатора. Для создания нужны все три базовых образца для исследований, образец компонента, сталь и золото.\n\nАналитических данных хватает на 3 дня работы мультианализатора.</AnalyzerDataRecipe.description>
+    <!-- Assembling Analyzer Data. -->
+    <AnalyzerDataRecipe.jobString>Собирает аналитические данные.</AnalyzerDataRecipe.jobString>
+
+    <!-- Extract Archotech Data -->
+    <ArchotechDataRecipe.label>Извлечь данные архотека</ArchotechDataRecipe.label>
+    <!-- Archotech data can only be found, rewarded, or extracted from rare artifacts. Archotech data are required for the archotech analyzer to function when doing research.\n\nArchotech data last 3 days when being researched at the archotech analyzer. -->
+    <ArchotechDataRecipe.description>Данные архотек можно найти, получить в награду или извлечь из редких артефактов архотеков. Данные архотеков нужны для работы архоанализаторов.\n\nДанных архотека хватает на 3 дня работы архоанализатора.</ArchotechDataRecipe.description>
+    <!-- Extracting Archotech Data. -->
+    <ArchotechDataRecipe.jobString>Извлекает данных архотека</ArchotechDataRecipe.jobString>
+</LanguageData>
