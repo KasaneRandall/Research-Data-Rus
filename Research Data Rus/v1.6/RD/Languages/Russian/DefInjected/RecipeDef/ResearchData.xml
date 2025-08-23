@@ -12,7 +12,7 @@
     <!-- Assemble Research Data -->
     <ResearchDataRecipe.label>Собрать исследовательские данные</ResearchDataRecipe.label>
     <!-- Research Data are used for high-tech research and is Assemble with steel, silver and all 3 basic research samples.\n\nResearch data last 24 hours when doing high-tech research. -->
-    <ResearchDataRecipe.description>Исследовательские данные используются для проведения простых исследований и создаются  с использованием одного из трёх базовых образцов для исследований с добавлением стали и серебра.\n\nИсследовательских данных хватает на 24 часа высокотехнологичного исследования.</ResearchDataRecipe.description>
+    <ResearchDataRecipe.description>Исследовательские данные используются для проведения высокотехнологичного исследования и создаются с использованием одного из трёх базовых образцов для исследований с добавлением стали и серебра.\n\nИсследовательских данных хватает на 24 часа высокотехнологичного исследования.</ResearchDataRecipe.description>
     <!-- Assembling Research Data. -->
     <ResearchDataRecipe.jobString>Собирает исследовательские данные.</ResearchDataRecipe.jobString>
 

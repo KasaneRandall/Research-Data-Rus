@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+    <!--Research Data Theory\Defs\RecipeDefs\Recipes_CombinedResearchSamples.xml-->
+
+    <!-- Combined Research Samples -->
+    <CombinedResearchSamplesRecipe.label>Объединить образцы</CombinedResearchSamplesRecipe.label>
+    <!-- Combined organic, metallic, and fabric research samples into one, that are used to assemble research and analyzer data -->
+    <CombinedResearchSamplesRecipe.description>Объединенные в один исследовательский комплект органические, металлические и тканевые образцы. Используется при написании исследовательских работ или сборке исследовательских данных.</CombinedResearchSamplesRecipe.description>
+    <!-- Combineding Research Samples. -->
+    <CombinedResearchSamplesRecipe.jobString>Объединяет образцы.</CombinedResearchSamplesRecipe.jobString>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\Rituals\Theory_Research_Simple.xml -->
+	
+	<!-- Do simple Theory Research to develop research theories to make theory papers, which you can combine with samples at the sample bench to create research papers required for doing simple research. -->
+	<TheoryResearchPattern.descOverride>Проводите простые теоретические исследования, чтобы потучить теоретические заметки, которые можно объединить с базовыми образцами, чтобы создать исследовательские работы, необходимые для проведения простых исследований.</TheoryResearchPattern.descOverride>
+</LanguageData>

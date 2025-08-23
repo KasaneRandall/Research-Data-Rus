@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Defs\Rituals\Theory_Research_Simple.xml -->
+	
+	<!-- Researcher -->
+	<TheoryResearchBehavior.roles.0.label>Исследователь</TheoryResearchBehavior.roles.0.label>
+	<!-- Spectators cannot contribute. -->
+	<TheoryResearchBehavior.spectatorFilter.description>Зрители не смогут внести свой вклад.</TheoryResearchBehavior.spectatorFilter.description>
+</LanguageData>

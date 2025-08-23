@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\Rituals\Theory_Research_Simple.xml -->
+	
+	<!-- indoors -->
+	<TheoryResearchOutcome.comps.1.label>в помещении</TheoryResearchOutcome.comps.1.label>
+	<!-- room cleanliness -->
+	<TheoryResearchOutcome.comps.2.label>чистота помещения</TheoryResearchOutcome.comps.2.label>
+	<!-- {PAWN_labelShort}'s INT skill (Max:10) -->
+	<TheoryResearchOutcome.comps.3.label>Навык интелекта {PAWN_labelShort} (Макс:10)</TheoryResearchOutcome.comps.3.label>
+	<!-- researcher's INT skill (Max:10) -->
+	<TheoryResearchOutcome.comps.3.labelAbstract>Навык интелекта исследователя (Макс:10)</TheoryResearchOutcome.comps.3.labelAbstract>
+	<!-- Failed -->
+	<TheoryResearchOutcome.outcomeChances.0.label>Плохо</TheoryResearchOutcome.outcomeChances.0.label>
+	<!-- The {0} failed! \n\n0 Theory papers were made. -->
+	<TheoryResearchOutcome.outcomeChances.0.description>{0} провалено! \n\nБыло создано 0 теоретических работ.</TheoryResearchOutcome.outcomeChances.0.description>
+	<!-- Satisfying -->
+	<TheoryResearchOutcome.outcomeChances.1.label>Нормально</TheoryResearchOutcome.outcomeChances.1.label>
+	<!-- The {0} was Satisfying! \n\n1 Theory paper was made. -->
+	<TheoryResearchOutcome.outcomeChances.1.description>{0} прошло нормально! \n\nБыла создана 1 теоретическая работа.</TheoryResearchOutcome.outcomeChances.1.description>
+	<!-- Outstanding -->
+	<TheoryResearchOutcome.outcomeChances.2.label>Хорошо</TheoryResearchOutcome.outcomeChances.2.label>
+	<!-- The {0} was Outstanding! \n\n2 Theory papers were made. \nYou gained theory inspiration, +15% to research for 12 hours. -->
+	<TheoryResearchOutcome.outcomeChances.2.description>{0} прошло хорошо! \n\nБыли созданы 2 теоретические работы. \nУчастники получили теоретическое вдохновение, +15% к исследованию в течение 12 часов.</TheoryResearchOutcome.outcomeChances.2.description>
+	<!-- Brilliant -->
+	<TheoryResearchOutcome.outcomeChances.3.label>Великолепно</TheoryResearchOutcome.outcomeChances.3.label>
+	<!-- The {0} was Brilliant! \n\n3 Theory papers were made. \nYou gained theory inspiration, +15% to research for 12 hours. -->
+	<TheoryResearchOutcome.outcomeChances.3.description>{0} прошло великолепно! \n\nБыли созданы 3 теоретические работы. \nУчастники получили теоретическое вдохновение, +15% к исследованию в течение 12 часов.</TheoryResearchOutcome.outcomeChances.3.description>
+</LanguageData>

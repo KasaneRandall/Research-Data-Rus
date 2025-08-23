@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\Rituals\Theory_Research_Advanced.xml -->
+	
+	<!-- indoors -->
+	<TheoryResearchAdvOutcome.comps.2.label>в помещении</TheoryResearchAdvOutcome.comps.2.label>
+	<!-- room cleanliness -->
+	<TheoryResearchAdvOutcome.comps.3.label>чистота помещения</TheoryResearchAdvOutcome.comps.3.label>
+	<!-- {PAWN_labelShort}'s INT skill (Max:20) -->
+	<TheoryResearchAdvOutcome.comps.4.label>Навык интелекта {PAWN_labelShort} (Макс:20)</TheoryResearchAdvOutcome.comps.4.label>
+	<!-- researcher's INT skill (Max:20) -->
+	<TheoryResearchAdvOutcome.comps.4.labelAbstract>Навык интелекта исследователя (Макс:20)</TheoryResearchAdvOutcome.comps.4.labelAbstract>
+	<!-- {PAWN_labelShort}'s INT skill (Max:20) -->
+	<TheoryResearchAdvOutcome.comps.5.label>Навык интелекта {PAWN_labelShort} (Макс:20)</TheoryResearchAdvOutcome.comps.5.label>
+	<!-- assistant's INT skill (Max:20) -->
+	<TheoryResearchAdvOutcome.comps.5.labelAbstract>Навык интелекта ассистента (Макс:20)</TheoryResearchAdvOutcome.comps.5.labelAbstract>
+	<!-- Failed -->
+	<TheoryResearchAdvOutcome.outcomeChances.0.label>Плохо</TheoryResearchAdvOutcome.outcomeChances.0.label>
+	<!-- The {0} failed! \n\n0 Theory papers were made. -->
+	<TheoryResearchAdvOutcome.outcomeChances.0.description>{0} провалено! \n\nБыло создано 0 теоретических работ.</TheoryResearchAdvOutcome.outcomeChances.0.description>
+	<!-- Satisfying -->
+	<TheoryResearchAdvOutcome.outcomeChances.1.label>Нормально</TheoryResearchAdvOutcome.outcomeChances.1.label>
+	<!-- The {0} was Satisfying! \n\n1 Theory paper was made. -->
+	<TheoryResearchAdvOutcome.outcomeChances.1.description>{0} прошло нормально! \n\nБыла создана 1 теоретическая работа.</TheoryResearchAdvOutcome.outcomeChances.1.description>
+	<!-- Outstanding -->
+	<TheoryResearchAdvOutcome.outcomeChances.2.label>Хорошо</TheoryResearchAdvOutcome.outcomeChances.2.label>
+	<!-- The {0} was Outstanding! \n\n2 Theory papers were made. \nYou gained theory inspiration, +15% to research for 12 hours. -->
+	<TheoryResearchAdvOutcome.outcomeChances.2.description>{0} прошло хорошо! \n\nБыли созданы 2 теоретические работы. \nУчастники получили теоретическое вдохновение, +15% к исследованию в течение 12 часов.</TheoryResearchAdvOutcome.outcomeChances.2.description>
+	<!-- Brilliant -->
+	<TheoryResearchAdvOutcome.outcomeChances.3.label>Великолепно</TheoryResearchAdvOutcome.outcomeChances.3.label>
+	<!-- The {0} was Brilliant! \n\n3 Theory papers were made. \nYou gained theory inspiration, +15% to research for 12 hours. -->
+	<TheoryResearchAdvOutcome.outcomeChances.3.description>{0} прошло великолепно! \n\nБыли созданы 3 теоретические работы. \nУчастники получили теоретическое вдохновение, +15% к исследованию в течение 12 часов.</TheoryResearchAdvOutcome.outcomeChances.3.description>
+</LanguageData>

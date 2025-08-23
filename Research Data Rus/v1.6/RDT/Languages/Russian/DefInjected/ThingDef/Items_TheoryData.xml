@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\ThigsDefs_Items\Items_TheoryData.xml -->
+	
+	<!-- Theory Papers -->
+	<TheoryPapers.label>Теоритические заметки</TheoryPapers.label>
+	<!-- Theory papers are used at the sample bench to turn theories into research papers that let you do simple research. \n\nTheory papers can be made at the simple research bench every 20 hours, doing theory researching. -->
+	<TheoryPapers.description>Теоритические заметки используются для создания исследовательских работ, необходимых для простых исследований. \n\nТеоритические заметки можно получить каждые 20 часов на простом исследовательском столе.</TheoryPapers.description>
+	
+	<!-- Theory Data -->
+	<TheoryData.label>Теоритические данные</TheoryData.label>
+	<!-- Theory data are used at the sample bench to turn advanced theories into research data that let you do high-tech research. \n\nTheory data can be made at the high-tech research bench every 20 hours, doing advanced theory researching. -->
+	<TheoryData.description>Теоритические данные используются для создания исследовательских данных, необходимых для высокотехнологичных исследований. \n\nТеоритические данные можно получить каждые 20 часов на выкотехнологичном исследовательском столе.</TheoryData.description>
+</LanguageData>

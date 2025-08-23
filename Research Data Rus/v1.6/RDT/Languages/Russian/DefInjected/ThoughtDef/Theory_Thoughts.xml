@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\Rituals\Theory_Thoughts.xml -->
+	
+	<!-- failed theory research -->
+	<FailedTheory.stages.0.label>плохое теоретическое исследование</FailedTheory.stages.0.label>
+	<!-- I was all out of research theories. -->
+	<FailedTheory.stages.0.description>У меня закончились все теории.</FailedTheory.stages.0.description>
+	
+	<!-- satisfying theory research -->
+	<SatisfyingTheory.stages.0.label>нормально теоретическое исследование</SatisfyingTheory.stages.0.label>
+	<!-- I came up with a research theory. -->
+	<SatisfyingTheory.stages.0.description>Я выдвинул исследовательскую теорию.</SatisfyingTheory.stages.0.description>
+	
+	<!-- outstanding theory research -->
+	<OutstandingTheory.stages.0.label>хорошее теоретическое исследование</OutstandingTheory.stages.0.label>
+	<!-- I came up with multiple research theories. -->
+	<OutstandingTheory.stages.0.description>Я выдвинул несколько исследовательских теорий.</OutstandingTheory.stages.0.description>
+	
+	<!-- brilliant theory research -->
+	<BrilliantTheory.stages.0.label>великолепное теоретическое исследование</BrilliantTheory.stages.0.label>
+	<!-- I had waves of brilliant research theories. -->
+	<BrilliantTheory.stages.0.description>Я выдвинул множество исследовательских теорий.</BrilliantTheory.stages.0.description>
+</LanguageData>

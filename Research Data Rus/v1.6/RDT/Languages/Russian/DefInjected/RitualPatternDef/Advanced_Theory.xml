@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<!-- Research Data Theory\Defs\Rituals\Theory_Research_Advanced.xml -->
+	
+	<!-- Do advanced Theory Research to develop research theories to make theory data, which you can combine with samples at the sample bench to create research data required for doing advanced research. -->
+	<TheoryResearchAdvPattern.descOverride>Проводите продвинутые теоретические исследования, чтобы потучить теоретические данные, которые можно объединить с базовыми образцами, чтобы создать исследовательские данные, необходимые для проведения высокотехнологичных исследований.</TheoryResearchAdvPattern.descOverride>
+</LanguageData>
