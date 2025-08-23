@@ -1,5 +1,5 @@
 <h1 align="center">Research Data Rus</h1>
-<span>Версия перевода 1.0.</span><br>
+<span>Версия перевода 1.1.</span><br>
 <span>Страница мода в мастерской <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3554472739">steam</a></span><br>
 <span>Поддерживаемые версии RimWorld:</span>
 <ul>
